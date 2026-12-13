@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 Apostilas Poliedro – ENEM, Medicina, FUVEST, UNICAMP e ITA</title>
+  <meta name="description" content="Coleção Completa Atualizada 2025/2026 + Bônus de Revisão. Material em PDF de alta qualidade com acesso imediato no e-mail e 7 dias de garantia." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0f172a;
+      --primary-light: #1e293b;
+      --accent: #f97316;
+      --accent-hover: #ea580c;
+      --green: #16a34a;
+      --green-hover: #15803d;
+      --blue: #0284c7;
+      --bg-light: #f8fafc;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--text-main);
+      background-color: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Bar */
+    .top-bar {
+      background: linear-gradient(90deg, #ea580c, #f97316);
+      color: var(--white);
+      text-align: center;
+      padding: 10px 16px;
+      font-size: 0.875rem;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: radial-gradient(circle at top right, #1e293b 0%, #0f172a 70%);
+      color: var(--white);
+      padding: 64px 0 72px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(249, 115, 22, 0.16);
+      border: 1px solid rgba(249, 115, 22, 0.45);
+      color: #fdba74;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: 2.65rem;
+      font-weight: 900;
+      line-height: 1.15;
+      margin-bottom: 20px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero h1 span {
+      color: #fb923c;
+    }
+
+    .hero p.subtitle {
+      font-size: 1.125rem;
+      color: #cbd5e1;
+      margin-bottom: 28px;
+      max-width: 600px;
+    }
+
+    .hero-bullets {
+      list-style: none;
+      margin-bottom: 32px;
+      display: grid;
+      gap: 12px;
+    }
+
+    .hero-bullets li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.98rem;
+      color: #f1f5f9;
+      font-weight: 500;
+    }
+
+    .check-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: rgba(22, 163, 74, 0.2);
+      color: #4ade80;
+      font-weight: 800;
+      font-size: 0.85rem;
+      flex-shrink: 0;
+    }
+
+    .btn-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: linear-gradient(180deg, #22c55e 0%, #16a34a 100%);
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1.1rem;
+      padding: 18px 34px;
+      border-radius: 12px;
+      box-shadow: 0 12px 28px rgba(22, 163, 74, 0.35);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+      text-align: center;
+      width: 100%;
+      max-width: 440px;
+    }
+
+    .btn-cta:hover {
+      transform: translateY(-2px);
+      background: linear-gradient(180deg, #16a34a 0%, #15803d 100%);
+      box-shadow: 0 16px 34px rgba(22, 163, 74, 0.45);
+    }
+
+    .trust-mini {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 16px;
+      font-size: 0.82rem;
+      color: #94a3b8;
+    }
+
+    /* Product Mockup Card in Hero */
+    .hero-card {
+      background: linear-gradient(145deg, #ffffff 0%, #f1f5f9 100%);
+      color: var(--text-main);
+      border-radius: 20px;
+      padding: 32px 28px;
+      box-shadow: 0 24px 50px rgba(0, 0, 0, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      text-align: center;
+      position: relative;
+    }
+
+    .discount-ribbon {
+      position: absolute;
+      top: -14px;
+      right: 20px;
+      background: #dc2626;
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 6px 14px;
+      border-radius: 999px;
+      box-shadow: 0 6px 14px rgba(220, 38, 38, 0.35);
+    }
+
+    .book-visual {
+      background: linear-gradient(135deg, #0284c7 0%, #1d4ed8 50%, #f97316 100%);
+      border-radius: 14px;
+      padding: 28px 20px;
+      color: #fff;
+      margin-bottom: 22px;
+      box-shadow: 0 12px 24px rgba(2, 132, 199, 0.25);
+    }
+
+    .book-visual .tag-exams {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      opacity: 0.9;
+      margin-bottom: 8px;
+    }
+
+    .book-visual h2 {
+      font-size: 1.85rem;
+      font-weight: 900;
+      line-height: 1.1;
+      margin-bottom: 6px;
+    }
+
+    .book-visual p {
+      font-size: 0.9rem;
+      opacity: 0.95;
+      font-weight: 600;
+    }
+
+    .price-box-mini .old-price {
+      font-size: 0.95rem;
+      color: #64748b;
+      text-decoration: line-through;
+    }
+
+    .price-box-mini .new-price {
+      font-size: 2.6rem;
+      font-weight: 900;
+      color: var(--green);
+      line-height: 1.1;
+      margin: 4px 0;
+    }
+
+    .price-box-mini .installments {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* Section General */
+    section {
+      padding: 72px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 48px;
+    }
+
+    .section-header .eyebrow {
+      color: var(--accent);
+      font-weight: 800;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .section-header h2 {
+      font-size: 2.1rem;
+      font-weight: 800;
+      color: var(--primary);
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+    }
+
+    /* Areas Grid */
+    .bg-gray {
+      background-color: var(--bg-light);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 22px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 26px rgba(15, 23, 42, 0.08);
+    }
+
+    .card-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: #fff7ed;
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+
+    .card h3 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+      color: var(--primary);
+    }
+
+    .card p {
+      font-size: 0.93rem;
+      color: var(--text-muted);
+    }
+
+    /* Benefits / Delivery */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .feature-box {
+      background: var(--bg-light);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+    }
+
+    .feature-box h3 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .feature-box p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* Offer Box */
+    .offer-section {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: var(--white);
+    }
+
+    .offer-card {
+      background: var(--white);
+      color: var(--text-main);
+      max-width: 680px;
+      margin: 0 auto;
+      border-radius: 24px;
+      padding: 44px 36px;
+      text-align: center;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
+      border: 3px solid var(--accent);
+    }
+
+    .offer-card h2 {
+      font-size: 1.9rem;
+      font-weight: 900;
+      margin-bottom: 10px;
+      color: var(--primary);
+    }
+
+    .offer-list {
+      list-style: none;
+      text-align: left;
+      max-width: 480px;
+      margin: 24px auto 28px;
+      display: grid;
+      gap: 12px;
+    }
+
+    .offer-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: #1e293b;
+    }
+
+    .offer-list li span.ok {
+      color: var(--green);
+      font-weight: 900;
+    }
+
+    .price-highlight {
+      background: #f0fdf4;
+      border: 1px dashed #86efac;
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 26px;
+    }
+
+    .price-highlight .from {
+      color: #64748b;
+      font-size: 1rem;
+      text-decoration: line-through;
+    }
+
+    .price-highlight .value {
+      font-size: 3.2rem;
+      font-weight: 900;
+      color: var(--green);
+      line-height: 1.1;
+      margin: 4px 0;
+    }
+
+    .price-highlight .note {
+      font-size: 0.9rem;
+      color: #166534;
+      font-weight: 700;
+    }
+
+    /* Guarantee */
+    .guarantee-box {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      background: var(--bg-light);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px;
+      max-width: 880px;
+      margin: 0 auto;
+    }
+
+    .guarantee-seal {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #f97316, #ea580c);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-weight: 900;
+      box-shadow: 0 10px 24px rgba(234, 88, 12, 0.3);
+      text-align: center;
+      line-height: 1.1;
+    }
+
+    .guarantee-seal span.days {
+      font-size: 2.2rem;
+    }
+
+    .guarantee-seal span.label {
+      font-size: 0.72rem;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+    }
+
+    /* FAQ */
+    .faq-list {
+      max-width: 780px;
+      margin: 0 auto;
+      display: grid;
+      gap: 14px;
+    }
+
+    details {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 22px;
+    }
+
+    summary {
+      font-weight: 700;
+      font-size: 1.02rem;
+      cursor: pointer;
+      color: var(--primary);
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::after {
+      content: "+";
+      font-size: 1.4rem;
+      color: var(--accent);
+      font-weight: 800;
+    }
+
+    details[open] summary::after {
+      content: "−";
+    }
+
+    details p {
+      margin-top: 12px;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* Footer */
+    footer {
+      background: #0f172a;
+      color: #94a3b8;
+      text-align: center;
+      padding: 40px 20px;
+      font-size: 0.875rem;
+    }
+
+    footer a {
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    /* Floating WhatsApp Button */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      background: #25d366;
+      color: #fff;
+      padding: 13px 20px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 0.92rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4);
+      z-index: 999;
+      transition: transform 0.2s ease;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.04);
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+      .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .grid-3 {
+        grid-template-columns: 1fr;
+      }
+      .hero h1 {
+        font-size: 2.1rem;
+      }
+    }
+
+    @media (max-width: 580px) {
+      .grid-4 {
+        grid-template-columns: 1fr;
+      }
+      .guarantee-box {
+        flex-direction: column;
+        text-align: center;
+      }
+      .offer-card {
+        padding: 32px 20px;
+      }
+      .price-highlight .value {
+        font-size: 2.6rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Barra de Aviso Superior -->
+  <div class="top-bar">
+    🔥 OFERTA PROMOCIONAL • COLEÇÃO COMPLETA ATUALIZADA 2025/2026 + BÔNUS DE REVISÃO POR APENAS R$ 35,00
+  </div>
+
+  <!-- Seção Principal (Hero) -->
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge">📚 ENEM • Medicina • FUVEST • UNICAMP • ITA</div>
+        <h1>2026 Apostilas <span>Poliedro</span> — Coleção Completa + Revisão</h1>
+        <p class="subtitle">
+          Prepare-se em casa com a base teórica e as listas de exercícios mais completas e aprovadas do país para conquistar sua vaga no ENEM e nos vestibulares mais concorridos.
+        </p>
+
+        <ul class="hero-bullets">
+          <li><span class="check-icon">✓</span> Coleção completa organizada por matérias e frentes</li>
+          <li><span class="check-icon">✓</span> Material atualizado 2025/2026 + Cadernos de Revisão e Exercícios</li>
+          <li><span class="check-icon">✓</span> PDFs em alta qualidade para celular, tablet, PC ou impressão</li>
+          <li><span class="check-icon">✓</span> Entrega imediata no seu e-mail logo após a confirmação</li>
+        </ul>
+
+        <a href="https://pay.hotmart.com/G99301050J" target="_blank" rel="noopener noreferrer" class="btn-cta">
+          GARANTIR MEU ACESSO AGORA →
+        </a>
+
+        <div class="trust-mini">
+          <span>🔒 Pagamento 100% Seguro via Hotmart</span>
+          <span>⚡ Acesso Imediato no E-mail</span>
+          <span>🛡️ 7 Dias de Garantia</span>
+        </div>
+      </div>
+
+      <!-- Card Visual do Produto -->
+      <div class="hero-card">
+        <div class="discount-ribbon">PROMOÇÃO • 50% OFF</div>
+        <div class="book-visual">
+          <div class="tag-exams">ITA • MEDICINA • ENEM • FUVEST</div>
+          <h2>APOSTILAS POLIEDRO</h2>
+          <p>Edição Completa 2025/2026 + Bônus</p>
+        </div>
+        <div class="price-box-mini">
+          <div class="old-price">De R$ 70,00 por apenas</div>
+          <div class="new-price">R$ 35,00</div>
+          <div class="installments">Pagamento único • Sem mensalidades</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- O que está incluso por área -->
+  <section class="bg-gray">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Conteúdo Programático Completo</span>
+        <h2>Tudo o que você recebe imediatamente no seu acesso</h2>
+        <p>Material estruturado por frentes de estudo, indo da teoria aprofundada até exercícios comentados e cadernos de revisão final.</p>
+      </div>
+
+      <div class="grid-4">
+        <div class="card">
+          <div class="card-icon">🧬</div>
+          <h3>Ciências da Natureza</h3>
+          <p>Física, Química e Biologia divididas por frentes com teoria detalhada, gráficos e questões no padrão ENEM, FUVEST e Medicina.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">📐</div>
+          <h3>Matemática</h3>
+          <p>Álgebra, Geometria Plana, Espacial, Analítica e Trigonometria com listas progressivas de exercícios do básico ao nível ITA.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🌍</div>
+          <h3>Ciências Humanas</h3>
+          <p>História Geral e do Brasil, Geografia, Filosofia e Sociologia atualizadas com foco em interpretação crítica e repertório.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">✍️</div>
+          <h3>Linguagens & Revisão</h3>
+          <p>Gramática, Literatura, Interpretação de Texto, Inglês/Espanhol + Cadernos Extras de Revisão e Exercícios direcionados.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vantagens de Estudar com o Material -->
+  <section>
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Praticidade Total</span>
+        <h2>Feito para quem busca alto desempenho nos estudos</h2>
+        <p>Estude no seu ritmo, onde estiver, sem depender de internet pesada ou mensalidades de cursinho.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="feature-box">
+          <h3>📩 Recebimento no E-mail</h3>
+          <p>Assim que o pagamento for confirmado (na hora via PIX ou Cartão), você recebe automaticamente no seu e-mail o link da Área de Membros da Hotmart.</p>
+        </div>
+
+        <div class="feature-box">
+          <h3>📱 Leitura ou Impressão</h3>
+          <p>Arquivos em PDF nítidos e organizados por pastas. Leia no computador, tablet ou celular, ou imprima os cadernos que preferir.</p>
+        </div>
+
+        <div class="feature-box">
+          <h3>💬 Suporte Direto no WhatsApp</h3>
+          <p>Ficou com qualquer dúvida antes ou depois da compra? Nossa equipe atende diretamente pelo WhatsApp para ajudar você.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção de Oferta Final -->
+  <section class="offer-section" id="oferta">
+    <div class="container">
+      <div class="offer-card">
+        <span class="badge" style="background:#fff7ed; color:#ea580c; border-color:#fdba74;">ACESSO IMEDIATO • PAGAMENTO ÚNICO</span>
+        <h2>Comece a estudar hoje com a Coleção Poliedro 2026</h2>
+        <p style="color:#475569;">Leve a coleção completa + cadernos de revisão por um valor simbólico.</p>
+
+        <ul class="offer-list">
+          <li><span class="ok">✔</span> Coleção Completa Apostilas Poliedro 2025/2026</li>
+          <li><span class="ok">✔</span> Todas as áreas: Natureza, Matemática, Humanas e Linguagens</li>
+          <li><span class="ok">✔</span> Bônus: Cadernos de Revisão e Listas de Exercícios</li>
+          <li><span class="ok">✔</span> Entrega automática no e-mail via Hotmart</li>
+          <li><span class="ok">✔</span> Garantia incondicional de 7 dias</li>
+        </ul>
+
+        <div class="price-highlight">
+          <div class="from">Valor normal: R$ 70,00</div>
+          <div class="value">R$ 35,00</div>
+          <div class="note">À vista no PIX, Boleto ou no Cartão de Crédito</div>
+        </div>
+
+        <a href="https://pay.hotmart.com/G99301050J" target="_blank" rel="noopener noreferrer" class="btn-cta">
+          COMPRAR AGORA POR R$ 35,00 →
+        </a>
+
+        <p style="margin-top:16px; font-size:0.85rem; color:#64748b;">
+          Dúvidas? Fale conosco no WhatsApp: <strong>(22) 98805-436</strong>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Garantia de 7 Dias -->
+  <section>
+    <div class="container">
+      <div class="guarantee-box">
+        <div class="guarantee-seal">
+          <span class="days">7</span>
+          <span class="label">Dias de Garantia</span>
+        </div>
+        <div>
+          <h3 style="font-size:1.45rem; font-weight:800; margin-bottom:8px; color:var(--primary);">
+            Risco Zero: Garantia Incondicional de 7 Dias
+          </h3>
+          <p style="color:var(--text-muted); font-size:0.98rem;">
+            Sua compra é protegida pela plataforma <strong>Hotmart</strong>. Você tem 7 dias completos para acessar o material, conferir as apostilas e avaliar a qualidade dos arquivos. Se por qualquer motivo não ficar satisfeito, basta solicitar o reembolso dentro do prazo e devolvemos 100% do seu investimento sem burocracia.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Perguntas Frequentes (FAQ) -->
+  <section class="bg-gray">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Tire suas dúvidas</span>
+        <h2>Perguntas Frequentes</h2>
+      </div>
+
+      <div class="faq-list">
+        <details>
+          <summary>Como vou receber as apostilas após a compra?</summary>
+          <p>Logo após a aprovação do pagamento, a Hotmart envia automaticamente um e-mail com seu link exclusivo de acesso à Área de Membros, onde todas as pastas e arquivos em PDF estão organizados para baixar.</p>
+        </details>
+
+        <details>
+          <summary>Em quanto tempo o acesso é liberado?</summary>
+          <p>Pagamentos via PIX ou Cartão de Crédito liberam o acesso em poucos segundos no seu e-mail. Pagamentos via boleto bancário levam de 1 a 2 dias úteis para compensação.</p>
+        </details>
+
+        <details>
+          <summary>Posso imprimir os arquivos ou ler no celular/tablet?</summary>
+          <p>Sim! Todos os materiais estão em formato PDF de alta resolução. Você pode baixar para estudar offline no celular, tablet, computador ou imprimir em casa/gráfica.</p>
+        </details>
+
+        <details>
+          <summary>O pagamento é mensal ou único?</summary>
+          <p>Pagamento único de R$ 35,00. Você não paga nenhuma mensalidade ou taxa extra.</p>
+        </details>
+
+        <details>
+          <summary>Como funciona o suporte pelo WhatsApp?</summary>
+          <p>Caso tenha qualquer dúvida antes da compra ou precise de ajuda para acessar seu e-mail após adquirir, basta clicar no botão flutuante do WhatsApp nesta página ou enviar mensagem para (22) 98805-436.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    <div class="container">
+      <p style="margin-bottom:8px; color:#e2e8f0; font-weight:700;">2026 Apostilas Poliedro – ENEM e Vestibulares</p>
+      <p style="margin-bottom:12px;">
+        Suporte ao Aluno via WhatsApp: <a href="https://wa.me/552298805436" target="_blank" rel="noopener noreferrer">(22) 98805-436</a> • Entrega via Hotmart
+      </p>
+      <p style="font-size:0.78rem; color:#64748b;">
+        Todos os direitos reservados. Este site não possui vínculo institucional direto com o Sistema de Ensino Poliedro; trata-se de comercialização de acervo digital de estudos com entrega via plataforma Hotmart.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante WhatsApp -->
+  <a href="https://wa.me/552298805436?text=Ol%C3%A1!%20Tenho%20d%C3%BAvidas%20sobre%20as%20Apostilas%20Poliedro%202026." class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+    💬 Suporte WhatsApp
+  </a>
+
+</body>
+</html>
